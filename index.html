@@ -1,0 +1,403 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>JWL Mish</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="logo">JWL Mish</div>
+
+    <nav>
+        <a href="cart.html" class="cart-link">🛒 Cart <span class="cart-badge"></span></a>
+        <a href="wishlist.html" class="nav-link">❤️ Wishlist</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">📞 Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <h1>JWL Mish Luxury Collection</h1>
+        <p>Timeless elegance. Royal designs. Premium craftsmanship.</p>
+        <div class="hero-actions">
+            <a href="#title" class="btn btn-primary">Shop Now</a>
+            <a href="cart.html" class="btn btn-secondary">View Cart</a>
+        </div>
+    </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products">
+    <h2 id="title">All Products</h2>
+
+    <div class="grid">
+
+        <!-- Earrings -->
+        <div class="card earrings">
+            <div class="img-box">
+                <img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0">
+            </div>
+            <div class="info">
+                <p>Gold Drop Earrings</p>
+                <p>₹599</p>
+                <div class="button-group">
+                    <button onclick="addToCart('Gold Drop Earrings',599)">Add to Cart</button>
+                    <button class="wishlist-btn" onclick="addToWishlist('Gold Drop Earrings',599)" title="Add to Wishlist">❤️</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card earrings">
+            <div class="img-box">
+                <img src="https://ops-official.net/cdn/shop/files/item-001-perlebbpe.jpg?v=1749122534">
+            </div>
+            <div class="info">
+                <p>Pearl Earrings</p>
+                <p>₹799</p>
+                <div class="button-group">
+                    <button onclick="addToCart('Pearl Earrings',799)">Add to Cart</button>
+                    <button class="wishlist-btn" onclick="addToWishlist('Pearl Earrings',799)" title="Add to Wishlist">❤️</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Necklaces -->
+        <div class="card necklaces">
+            <div class="img-box">
+                <img src="https://files.royalcoster.com/files/7/4/2/1/HouseofJewels_Banner_Mobile.png?width=784&height=496&mode=crop">
+            </div>
+            <div class="info">
+                <p>Royal Gold Necklace</p>
+                <p>₹2499</p>
+                <div class="button-group">
+                    <button onclick="addToCart('Royal Gold Necklace',2499)">Add to Cart</button>
+                    <button class="wishlist-btn" onclick="addToWishlist('Royal Gold Necklace',2499)" title="Add to Wishlist">❤️</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card necklaces">
+            <div class="img-box">
+                <img src="https://yellowchimes.com/cdn/shop/files/1737695148981_3.jpg?v=1742992938">
+            </div>
+            <div class="info">
+                <p>Diamond Pendant Necklace</p>
+                <p>₹2999</p>
+                <div class="button-group">
+                    <button onclick="addToCart('Diamond Pendant Necklace',2999)">Add to Cart</button>
+                    <button class="wishlist-btn" onclick="addToWishlist('Diamond Pendant Necklace',2999)" title="Add to Wishlist">❤️</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Rings -->
+        <div class="card rings">
+            <div class="img-box">
+                <img src="https://images.unsplash.com/photo-1603561596112-0a132b757442">
+            </div>
+            <div class="info">
+                <p>Diamond Ring</p>
+                <p>₹1499</p>
+                <div class="button-group">
+                    <button onclick="addToCart('Diamond Ring',1499)">Add to Cart</button>
+                    <button class="wishlist-btn" onclick="addToWishlist('Diamond Ring',1499)" title="Add to Wishlist">❤️</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card rings">
+            <div class="img-box">
+                <img src="https://salty.co.in/cdn/shop/files/Salty-6180772.jpg?v=1773388368&width=600">
+            </div>
+            <div class="info">
+                <p>Gold Band Ring</p>
+                <p>₹999</p>
+                <div class="button-group">
+                    <button onclick="addToCart('Gold Band Ring',999)">Add to Cart</button>
+                    <button class="wishlist-btn" onclick="addToWishlist('Gold Band Ring',999)" title="Add to Wishlist">❤️</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bracelets -->
+        <div class="card bracelets">
+            <div class="img-box">
+                <img src="https://cdn.vibecity.in/providers/63b547836e6b950011027a3d/28d1025f-035c-4ae1-8971-6b4890e1b7fb_48b865f5-df4a-4bf3-ae3c-d579d3edfb4d.jpg">
+            </div>
+            <div class="info">
+                <p>Luxury Bracelet</p>
+                <p>₹1299</p>
+                <div class="button-group">
+                    <button onclick="addToCart('Luxury Bracelet',1299)">Add to Cart</button>
+                    <button class="wishlist-btn" onclick="addToWishlist('Luxury Bracelet',1299)" title="Add to Wishlist">❤️</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card bracelets">
+            <div class="img-box">
+                <img src="https://www.shopteh.in/cdn/shop/files/IMG_7065.jpg?v=1732468066">
+            </div>
+            <div class="info">
+                <p>Beaded Bracelet</p>
+                <p>₹699</p>
+                <div class="button-group">
+                    <button onclick="addToCart('Beaded Bracelet',699)">Add to Cart</button>
+                    <button class="wishlist-btn" onclick="addToWishlist('Beaded Bracelet',699)" title="Add to Wishlist">❤️</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Chains -->
+        <div class="card chains">
+            <div class="img-box">
+                <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f">
+            </div>
+            <div class="info">
+                <p>Gold Chain</p>
+                <p>₹999</p>
+                <div class="button-group">
+                    <button onclick="addToCart('Gold Chain',999)">Add to Cart</button>
+                    <button class="wishlist-btn" onclick="addToWishlist('Gold Chain',999)" title="Add to Wishlist">❤️</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Anklets -->
+        <div class="card anklets">
+            <div class="img-box">
+                <img src="https://kickyandperky.com/cdn/shop/files/SILANKCH002-4.jpg?v=1754912665">
+            </div>
+            <div class="info">
+                <p>Silver Anklet</p>
+                <p>₹499</p>
+                <div class="button-group">
+                    <button onclick="addToCart('Silver Anklet',499)">Add to Cart</button>
+                    <button class="wishlist-btn" onclick="addToWishlist('Silver Anklet',499)" title="Add to Wishlist">❤️</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bangles -->
+        <div class="card bangles">
+            <div class="img-box">
+                <img src="https://m.media-amazon.com/images/I/71g+onicCOL._AC_UY1100_.jpg">
+            </div>
+            <div class="info">
+                <p>Gold Bangles Set</p>
+                <p>₹1999</p>
+                <div class="button-group">
+                    <button onclick="addToCart('Gold Bangles ',1999)">Add to Cart</button>
+                    <button class="wishlist-btn" onclick="addToWishlist('Gold Bangles ',1999)" title="Add to Wishlist">❤️</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<script>
+// Smooth scroll animation on load
+document.addEventListener('DOMContentLoaded', () => {
+    // Animate cards on scroll
+    const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -100px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.style.animation = 'slideInUp 0.6s ease-out forwards';
+                observer.unobserve(entry.target);
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('.card').forEach(card => {
+        observer.observe(card);
+    });
+
+    // Animate buttons
+    document.querySelectorAll('.btn').forEach(btn => {
+        btn.addEventListener('mouseenter', function() {
+            this.style.transform = 'translateY(-4px) scale(1.05)';
+        });
+        btn.addEventListener('mouseleave', function() {
+            this.style.transform = 'translateY(0) scale(1)';
+        });
+    });
+    
+    // Initialize cart count
+    updateCartCount();
+});
+
+function filterProducts(category) {
+    let cards = document.querySelectorAll(".card");
+    let title = document.getElementById("title");
+    let activeCount = 0;
+
+    cards.forEach((card, index) => {
+        card.style.transition = 'all 0.3s ease';
+        const shouldShow = category === "all" || card.classList.contains(category);
+        
+        if (shouldShow) {
+            card.style.display = "block";
+            card.style.opacity = "1";
+            card.style.transform = "scale(1)";
+            setTimeout(() => {
+                card.style.animation = `slideInUp 0.4s ease-out ${index * 0.05}s forwards`;
+            }, 10);
+            activeCount++;
+        } else {
+            card.style.opacity = "0";
+            card.style.transform = "scale(0.8)";
+            setTimeout(() => {
+                card.style.display = "none";
+            }, 300);
+        }
+    });
+
+    // Update title with animation
+    title.style.transition = 'all 0.3s ease';
+    title.style.opacity = "0";
+    setTimeout(() => {
+        title.innerText = category === "all" ? "All Products (" + activeCount + ")" : category.toUpperCase() + " (" + activeCount + ")";
+        title.style.opacity = "1";
+    }, 150);
+}
+
+function showAll() {
+    filterProducts("all");
+}
+
+function addToCart(name, price) {
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+    cart.push({name, price, id: Date.now()});
+    localStorage.setItem("cart", JSON.stringify(cart));
+    
+    showNotification(`✓ ${name} added to cart!`, 'success');
+    updateCartCount();
+}
+
+function addToWishlist(name, price) {
+    let wishlist = JSON.parse(localStorage.getItem("wishlist")) || [];
+    
+    if (wishlist.find(item => item.name === name)) {
+        showNotification(`Already in your wishlist!`, 'info');
+        return;
+    }
+    
+    wishlist.push({name, price, id: Date.now()});
+    localStorage.setItem("wishlist", JSON.stringify(wishlist));
+    showNotification(`❤️ ${name} added to wishlist!`, 'success');
+}
+
+function updateCartCount() {
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+    let cartBadge = document.querySelector('.cart-badge');
+    if (cartBadge) {
+        cartBadge.textContent = cart.length;
+        cartBadge.style.display = cart.length > 0 ? 'block' : 'none';
+    }
+}
+
+function showNotification(message, type = 'success') {
+    const notification = document.createElement('div');
+    let bgColor = '#4CAF50'; // success (green)
+    if (type === 'error') bgColor = '#f44336'; // red
+    if (type === 'info') bgColor = 'gold'; // gold
+    
+    notification.style.cssText = `
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        background: ${bgColor};
+        color: ${type === 'error' ? 'white' : type === 'info' ? 'black' : 'white'};
+        padding: 15px 25px;
+        border-radius: 8px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+        animation: slideInNotif 0.4s ease-out;
+        z-index: 10000;
+        font-weight: bold;
+    `;
+    notification.textContent = message;
+    document.body.appendChild(notification);
+    
+    setTimeout(() => {
+        notification.style.animation = 'slideOutNotif 0.4s ease-in forwards';
+        setTimeout(() => notification.remove(), 400);
+    }, 2500);
+}
+
+// Add animations to CSS
+const style = document.createElement('style');
+style.textContent = `
+    @keyframes slideInUp {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    
+    @keyframes slideInNotif {
+        from {
+            transform: translateX(400px);
+            opacity: 0;
+        }
+        to {
+            transform: translateX(0);
+            opacity: 1;
+        }
+    }
+    
+    @keyframes slideOutNotif {
+        to {
+            transform: translateX(400px);
+            opacity: 0;
+        }
+    }
+    
+    @keyframes heartbeat {
+        0%, 100% {
+            transform: scale(1);
+        }
+        50% {
+            transform: scale(1.2);
+        }
+    }
+    
+    .btn {
+        position: relative;
+        overflow: hidden;
+    }
+    
+    .btn::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: rgba(255,255,255,0.2);
+        transition: left 0.3s ease;
+        z-index: -1;
+    }
+    
+    .btn:hover::before {
+        left: 100%;
+    }
+`;
+document.head.appendChild(style);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Us - JWL Mish</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .about-hero {
+            background: linear-gradient(135deg, #2a1f00 0%, #0f0f0f 100%);
+            padding: 80px 40px;
+            text-align: center;
+            border-bottom: 2px solid rgba(255, 215, 0, 0.3);
+            animation: pageIn 0.6s ease-out;
+        }
+        
+        .about-hero h1 {
+            font-size: 3rem;
+            color: gold;
+            margin: 0 0 20px;
+            text-shadow: 0 0 30px rgba(255, 215, 0, 0.3);
+            letter-spacing: 2px;
+        }
+        
+        .about-section {
+            max-width: 1000px;
+            margin: 60px auto;
+            padding: 0 40px;
+            animation: slideInUp 0.8s ease-out;
+        }
+        
+        .about-section h2 {
+            font-size: 2rem;
+            color: gold;
+            margin-bottom: 20px;
+            border-left: 4px solid gold;
+            padding-left: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .about-section p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #ddd;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+        
+        .values {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+        
+        .value-card {
+            background: #1a1a1a;
+            padding: 30px;
+            border-left: 4px solid gold;
+            border-radius: 8px;
+            text-align: center;
+            transition: all 0.4s ease;
+            cursor: pointer;
+        }
+        
+        .value-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(255, 215, 0, 0.2);
+            background: #222;
+        }
+        
+        .value-card .icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+        
+        .value-card h3 {
+            color: gold;
+            margin: 15px 0;
+            font-size: 1.5rem;
+        }
+        
+        .value-card p {
+            text-align: center;
+            font-size: 0.95rem;
+        }
+        
+        .timeline {
+            position: relative;
+            padding: 40px 0;
+        }
+        
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: gold;
+            transform: translateX(-50%);
+        }
+        
+        .timeline-item {
+            margin-bottom: 50px;
+            position: relative;
+        }
+        
+        .timeline-item:nth-child(odd) .timeline-content {
+            margin-left: 0;
+            margin-right: 52%;
+            text-align: right;
+        }
+        
+        .timeline-item:nth-child(even) .timeline-content {
+            margin-left: 52%;
+            margin-right: 0;
+            text-align: left;
+        }
+        
+        .timeline-dot {
+            position: absolute;
+            left: 50%;
+            top: 0;
+            width: 20px;
+            height: 20px;
+            background: gold;
+            border: 4px solid #0f0f0f;
+            border-radius: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .timeline-content {
+            background: #1a1a1a;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 215, 0, 0.3);
+        }
+        
+        .timeline-content h3 {
+            color: gold;
+            margin-top: 0;
+        }
+        
+        .team-section {
+            margin-top: 60px;
+        }
+        
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .team-member {
+            background: #1a1a1a;
+            border: 1px solid rgba(255, 215, 0, 0.3);
+            border-radius: 8px;
+            overflow: hidden;
+            text-align: center;
+            transition: all 0.4s ease;
+            cursor: pointer;
+        }
+        
+        .team-member:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 40px rgba(255, 215, 0, 0.25);
+        }
+        
+        .team-member-avatar {
+            width: 100%;
+            height: 250px;
+            background: linear-gradient(135deg, #2a1f00, #0f0f0f);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+        }
+        
+        .team-member-info {
+            padding: 20px;
+        }
+        
+        .team-member h3 {
+            color: gold;
+            margin: 15px 0 5px;
+        }
+        
+        .team-member p {
+            color: #aaa;
+            font-size: 0.9rem;
+            margin: 0;
+        }
+        
+        @keyframes pageIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .cta-section {
+            background: linear-gradient(135deg, #2a1f00 0%, #1a1a1a 100%);
+            padding: 40px;
+            text-align: center;
+            margin-top: 60px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 215, 0, 0.3);
+        }
+        
+        .cta-section h3 {
+            color: gold;
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+        
+        .cta-section a {
+            display: inline-block;
+            background: gold;
+            color: black;
+            padding: 15px 40px;
+            border-radius: 999px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .cta-section a:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(255, 215, 0, 0.4);
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <div class="logo">JWL Mish</div>
+        <nav>
+            <a href="index.html" class="nav-link">🏠 Home</a>
+            <a href="cart.html" class="cart-link">🛒 Cart <span class="cart-badge"></span></a>
+            <a href="wishlist.html" class="nav-link">❤️ Wishlist</a>
+            <a href="contact.html" class="nav-link">📞 Contact</a>
+        </nav>
+    </header>
+    
+    <div class="about-hero">
+        <h1>About JWL Mish</h1>
+        <p>Crafting Timeless Elegance Since 2015</p>
+    </div>
+    
+    <div class="about-section">
+        <h2>Our Story</h2>
+        <p>
+            JWL Mish began as a passionate dream to bring premium jewelry within reach of jewelry enthusiasts who appreciate fine craftsmanship and timeless elegance. With over a decade of expertise in the jewelry industry, we have perfected the art of selecting and showcasing the most exquisite pieces from around the world.
+        </p>
+        <p>
+            Each piece in our collection tells a story of tradition, innovation, and luxury. We believe that jewelry is not just an accessory; it's a reflection of your personality and a testament to your refined taste.
+        </p>
+    </div>
+    
+    <div class="about-section">
+        <h2>Our Values</h2>
+        <div class="values">
+            <div class="value-card">
+                <div class="icon">💎</div>
+                <h3>Quality</h3>
+                <p>Every piece is carefully inspected to ensure premium quality and durability.</p>
+            </div>
+            <div class="value-card">
+                <div class="icon">🤝</div>
+                <h3>Trust</h3>
+                <p>We believe in transparency and building long-lasting relationships with our customers.</p>
+            </div>
+            <div class="value-card">
+                <div class="icon">🌟</div>
+                <h3>Excellence</h3>
+                <p>We strive for excellence in every aspect of our business, from products to service.</p>
+            </div>
+            <div class="value-card">
+                <div class="icon">🚀</div>
+                <h3>Innovation</h3>
+                <p>We continuously innovate to bring you the latest trends in jewelry design.</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="about-section">
+        <h2>Our Journey</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>2015</h3>
+                    <p>JWL Mish was founded with a vision to revolutionize luxury jewelry retail.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>2017</h3>
+                    <p>Expanded our collection to include international designers and artisans.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>2019</h3>
+                    <p>Launched our online platform to serve customers worldwide.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>2023</h3>
+                    <p>Achieved 50,000+ satisfied customers and continued to innovate.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>2024</h3>
+                    <p>Introduced AR try-on feature and personalized recommendation system.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="about-section team-section">
+        <h2>Our Team</h2>
+        <div class="team-grid">
+            <div class="team-member">
+                <div class="team-member-avatar">👑</div>
+                <div class="team-member-info">
+                    <h3>Sarah Johnson</h3>
+                    <p>Founder & CEO</p>
+                </div>
+            </div>
+            <div class="team-member">
+                <div class="team-member-avatar">💼</div>
+                <div class="team-member-info">
+                    <h3>Michael Chen</h3>
+                    <p>Creative Director</p>
+                </div>
+            </div>
+            <div class="team-member">
+                <div class="team-member-avatar">🎯</div>
+                <div class="team-member-info">
+                    <h3>Emma Wilson</h3>
+                    <p>Customer Experience Manager</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="about-section">
+        <div class="cta-section">
+            <h3>Ready to Find Your Perfect Piece?</h3>
+            <p>Explore our exclusive collection of premium jewelry designed for elegance and style.</p>
+            <a href="index.html">Shop Now</a>
+        </div>
+    </div>
+    
+    <footer style="text-align: center; padding: 40px; color: #888; border-top: 1px solid rgba(255,215,0,0.1); margin-top: 60px;">
+        <p>&copy; 2024 JWL Mish. All rights reserved. | Crafting Timeless Elegance</p>
+    </footer>
+    
+    <script>
+        function updateCartCount() {
+            let cart = JSON.parse(localStorage.getItem("cart")) || [];
+            let cartBadge = document.querySelector('.cart-badge');
+            if (cartBadge) {
+                cartBadge.textContent = cart.length;
+                cartBadge.style.display = cart.length > 0 ? 'block' : 'none';
+            }
+        }
+        
+        document.addEventListener('DOMContentLoaded', updateCartCount);
+        window.addEventListener('load', updateCartCount);
+    </script>
+</body>
+</html>
